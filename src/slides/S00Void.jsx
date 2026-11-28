@@ -1,12 +1,12 @@
 import React, { useEffect, useState } from 'react';
-import { IconFullscreen } from '../components/Icons.jsx';
+import { IconArrowRight, IconFullscreen } from '../components/Icons.jsx';
 
 /**
  * Slide 1 is intentionally wordless: the Three.js void, anomaly, drones and
  * particle field are the entire stage. Everything interactive happens on the
- * canvas, except for the small fullscreen toggle in the corner.
+ * canvas, except for the small advance and fullscreen controls in the corner.
  */
-export default function S00Void({ onFullscreen }) {
+export default function S00Void({ onFullscreen, onNext }) {
   const [isFullscreen, setIsFullscreen] = useState(false);
 
   useEffect(() => {
@@ -18,6 +18,16 @@ export default function S00Void({ onFullscreen }) {
 
   return (
     <section className="slide s-void" aria-label="Opening remarks in the void">
+      <button
+        type="button"
+        className="void-next"
+        onClick={() => onNext?.()}
+        title="Next slide"
+        aria-label="Next slide"
+      >
+        <span>Next</span>
+        <IconArrowRight />
+      </button>
       <button
         type="button"
         className={`void-fs${isFullscreen ? ' is-on' : ''}`}

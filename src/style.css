@@ -10090,7 +10090,52 @@ kbd,
   }
 }
 
-/* Slide 01 fullscreen toggle — the only visible control on the void stage. */
+/* Slide 01 controls — glassmorphic advance + fullscreen, the only visible UI. */
+.s-void .void-next {
+  position: fixed;
+  right: calc(clamp(16px, 2.2vw, 30px) + 46px + 12px);
+  bottom: clamp(16px, 2.2vh, 30px);
+  z-index: 24;
+  display: inline-flex;
+  height: 46px;
+  align-items: center;
+  gap: 8px;
+  padding: 0 17px;
+  border: 1px solid rgba(147, 166, 201, 0.24);
+  border-radius: 999px;
+  background: rgba(3, 8, 20, 0.46);
+  color: #c8d4e8;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  line-height: 1;
+  text-transform: uppercase;
+  opacity: 0.62;
+  pointer-events: auto;
+  cursor: pointer;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: opacity 0.25s ease, border-color 0.25s ease, color 0.25s ease,
+    background 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.s-void .void-next svg {
+  width: 16px;
+  height: 16px;
+}
+
+.s-void .void-next:hover,
+.s-void .void-next:focus-visible {
+  border-color: rgba(94, 231, 255, 0.65);
+  outline: none;
+  background: rgba(94, 231, 255, 0.1);
+  color: var(--cyan);
+  opacity: 1;
+  box-shadow: 0 0 24px rgba(94, 231, 255, 0.18);
+  transform: translateY(-1px);
+}
+
 .s-void .void-fs {
   position: fixed;
   right: clamp(16px, 2.2vw, 30px);

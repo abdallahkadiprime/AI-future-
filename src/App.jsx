@@ -229,7 +229,7 @@ export default function App() {
   let content = null;
   switch (index) {
     case 0:
-      content = <S00Void onFullscreen={fullscreen} />;
+      content = <S00Void onFullscreen={fullscreen} onNext={common.onNext} />;
       break;
     case 1:
       content = <S01Question engine={engine} onNext={common.onNext} onSources={common.onSources} />;
