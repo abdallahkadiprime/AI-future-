@@ -55,6 +55,7 @@ export default function S03Voices({ onSource, onNext }) {
                   type="button"
                   key={s.id}
                   className={`speaker-pin${s.id === activeId ? ' is-active' : ''}`}
+                  data-speaker={s.id}
                   style={{ left: `${pinX(s)}%`, top: `${pinY(s)}%`, '--pin': s.accent }}
                   onClick={() => setActiveId(s.id)}
                   aria-label={`Inspect ${s.name}`}

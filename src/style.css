@@ -10531,3 +10531,144 @@ kbd,
   }
 }
 
+/* --------------------------------------------------------------------------
+   Slide 04 — mobile stance spectrum.
+   Scoped to <768px so desktop scatter coordinates and sizing stay untouched.
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 767px) {
+  .s-voices .spectrum {
+    min-height: 500px;
+    padding: 52px 14px 62px 30px;
+    border-radius: 12px;
+  }
+
+  .s-voices .spectrum-grid {
+    min-height: 382px;
+  }
+
+  .s-voices .spectrum-y-label {
+    left: 8px;
+    font-size: 8px !important;
+    letter-spacing: 0.14em;
+  }
+
+  /* Lift the window label into the chart's top padding so it clears the
+     quadrant labels instead of sharing their top row. */
+  .s-voices .spectrum-band span {
+    top: -36px;
+    font-size: 8px;
+    letter-spacing: 0.12em;
+  }
+
+  .s-voices .spectrum-quarter {
+    font-size: 8px;
+    letter-spacing: 0.08em;
+  }
+
+  .s-voices .speaker-pin {
+    gap: 2px;
+  }
+
+  .s-voices .speaker-pin-dot {
+    width: 3px;
+    height: 3px;
+    margin-bottom: 1px;
+  }
+
+  .s-voices .speaker-pin-portrait {
+    width: 32px;
+    height: 32px;
+    box-shadow: 0 0 0 2px rgba(3, 5, 12, 0.7),
+      0 0 12px color-mix(in srgb, var(--pin) 30%, transparent);
+  }
+
+  .s-voices .speaker-pin-name {
+    padding: 1px 4px;
+    font-size: 10px !important;
+    line-height: 1.25 !important;
+    letter-spacing: 0.02em;
+  }
+
+  .s-voices .speaker-pin-horizon {
+    display: none;
+  }
+
+  .s-voices .speaker-pin:hover .speaker-pin-portrait,
+  .s-voices .speaker-pin.is-active .speaker-pin-portrait {
+    transform: scale(1.1);
+    box-shadow: 0 0 0 2px rgba(3, 5, 12, 0.7), 0 0 18px var(--pin);
+  }
+
+  /* Mobile-specific scatter coordinates: keep the axis meaning while giving
+     every portrait enough room for its full label. */
+  .s-voices .speaker-pin[data-speaker="amodei"] {
+    left: 18% !important;
+    top: 12% !important;
+  }
+
+  .s-voices .speaker-pin[data-speaker="hinton"] {
+    left: 44% !important;
+    top: 20% !important;
+  }
+
+  .s-voices .speaker-pin[data-speaker="altman"] {
+    left: 29% !important;
+    top: 36% !important;
+  }
+
+  .s-voices .speaker-pin[data-speaker="musk"] {
+    left: 57% !important;
+    top: 35% !important;
+  }
+
+  .s-voices .speaker-pin[data-speaker="hassabis"] {
+    left: 39% !important;
+    top: 58% !important;
+  }
+
+  .s-voices .speaker-pin[data-speaker="lecun"] {
+    left: 68% !important;
+    top: 68% !important;
+  }
+
+  .s-voices .speaker-pin[data-speaker="acemoglu"] {
+    left: 80% !important;
+    top: 85% !important;
+  }
+
+  /* Stack the two bottom axis captions instead of letting them collide. */
+  .s-voices .spectrum-x-label {
+    right: 14px;
+    bottom: 34px;
+    left: 30px;
+    font-size: 9.5px !important;
+    line-height: 1.35 !important;
+    letter-spacing: 0.1em;
+  }
+
+  .s-voices .spectrum-axis-note {
+    right: auto;
+    bottom: 16px;
+    left: 30px;
+    font-size: 9px !important;
+    line-height: 1.35 !important;
+  }
+
+  .s-voices .spectrum-key {
+    gap: 6px 12px;
+    font-size: 9px !important;
+    line-height: 1.45 !important;
+  }
+
+  .s-voices .voices-consensus {
+    grid-template-columns: 1fr;
+    align-items: start;
+    gap: 12px;
+  }
+
+  .s-voices .voices-consensus .text-link {
+    justify-self: start;
+  }
+}
+
