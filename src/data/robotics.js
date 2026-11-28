@@ -1,0 +1,78 @@
+export const ROBOTS = [
+  {
+    id: 'home',
+    label: 'Home humanoids',
+    short: 'Home',
+    tab: '01 · HOME',
+    status: 'PILOT, NOT PRODUCT',
+    title: 'The home assistant is a supervised pilot.',
+    deck: 'Tesla Optimus and 1X NEO are moving from factory floors and demo videos into real homes. The gap is autonomy, battery, cost and trust.',
+    tone: '#5ee7ff',
+    body:
+      'Tesla is deploying Optimus in its own factories first; 1X is shipping NEO to early-access homes with remote human operators still driving many tasks through onboard cameras. The vision is laundry, dishes, tidying and fetching. The reality is a supervised machine with a price tag.',
+    facts: [
+      ['Optimus', '2.3 kWh pack · ~8h target · $20k–$30k target price · factories first'],
+      ['1X NEO', '$20k buy or $499/month · early-access homes · teleoperation'],
+      ['The gap', 'Battery, dexterity, cost, privacy, safety and remote supervision'],
+    ],
+    reality: '“Full home assistant” is the vision. “Remote-operated early access” is the 2026 reality.',
+    sourceKeys: ['optimus', 'neo', 'neoTeleop'],
+  },
+  {
+    id: 'meta',
+    label: 'Meta Muse / Max',
+    short: 'Meta',
+    tab: '02 · META',
+    status: 'RESEARCH PROTOTYPE',
+    title: 'Muse gets a body.',
+    deck: 'Meta’s reported humanoid prototype, Max, gives its Muse agent a physical interface. A second version is already in development.',
+    tone: '#b69cff',
+    body:
+      'Reports in late 2026 describe Max as a roughly 1.5-metre, ~106-pound prototype built with Fourier Intelligence in about three months, running Nvidia’s Jetson Thor and using five-fingered hands and a display face. Max 2 is reported to add better hands, a redesigned torso, a projector and new sensors. Meta says the work is research; a consumer launch is not imminent.',
+    facts: [
+      ['Max', '~1.5 m · ~106 lb · built with Fourier in ~3 months'],
+      ['Stack', 'Nvidia Jetson Thor · five-fingered hands · expressive display'],
+      ['Max 2', 'Better hands · redesigned torso · projector · stair sensors'],
+    ],
+    reality: 'The strategic asset is the physical-interaction data flywheel, not a near-term consumer robot.',
+    sourceKeys: ['metaMax'],
+  },
+  {
+    id: 'instinct',
+    label: 'Instinct industrial',
+    short: 'Instinct',
+    tab: '03 · INSTINCT',
+    status: 'DEPLOYING IN 2026',
+    title: 'The boring robot that already works.',
+    deck: 'InstinctGrind combines an industrial arm, 3D scanning and adaptive force control to automate hazardous metal finishing.',
+    tone: '#ffc857',
+    body:
+      'Instinct’s scan-and-plan stack integrates perception, planning and reinforcement-learning-based force control so a standard industrial robot can grind, deburr and polish high-mix metal castings without manual reprogramming for every part. The human moves from holding the grinder to supervising the cell and owning quality control.',
+    facts: [
+      ['The cell', 'Industrial robot + 3D scanner + AI controller + operator interface'],
+      ['The edge', 'Adaptive force control for complex, contact-rich geometries'],
+      ['The human', 'Supervision, exception handling, quality control and accountability'],
+    ],
+    reality: 'Narrow, dangerous, measurable. This is where physical AI earns its ROI before the humanoid hype cycle catches up.',
+    sourceKeys: ['instinct', 'instinctArm'],
+  },
+  {
+    id: 'uhi',
+    label: 'Universal High Income',
+    short: 'UHI',
+    tab: '04 · UHI',
+    status: 'POLICY DEBATE',
+    title: 'If robots do the work, who sends the check?',
+    deck: 'Musk’s “universal high income” is the distribution proposal for a work-optional economy. Ownership and funding are the unresolved part.',
+    tone: '#ff8f5c',
+    body:
+      'Musk predicts AI and robots will eventually do all digital jobs and most physical jobs, making work optional in 10–20 years. His answer is universal high income: as robots produce an abundance of goods and services, federal payments funded by growth in the money supply give everyone a high income without needing to work. Critics ask who owns the robots, whether the checks are inflationary, how the transition is financed, and what work means when it is no longer economically required.',
+    facts: [
+      ['Musk', 'All digital jobs + most physical jobs, eventually · work optional'],
+      ['UHI', 'Federal checks · money-supply growth · abundant goods and services'],
+      ['Debate', 'Robot ownership, inflation, political will, meaning and status'],
+    ],
+    reality: 'UHI is a distribution argument, not a robotics breakthrough. The robot has to ship before the check can clear.',
+    sourceKeys: ['muskJobs', 'muskUHI', 'muskUHIcritique'],
+  },
+];

@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: future-talk
+    runtime: node
+    plan: free
+    buildCommand: bun install && bun run build
+    startCommand: bun run server.ts
+    healthCheckPath: /api/health
+    envVars:
+      - key: DEEPSEEK_API_KEY
+        sync: false
